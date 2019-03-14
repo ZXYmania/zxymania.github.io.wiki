@@ -1,14 +1,9 @@
-# Docker Image vs container
-This is a combination of a file system and parameters. It rolls up everything you need to run an application. It has no state attached to it and once built is never changed, however images can be rebuilt. An image could be considered a class and a container and instance of that class. Every container is immutable because it is only defined via the image.
-
-
-# Nuts and bolts what is a docker Image
-An image is a serious of files or layers.
-
+# Docker Image
+This is a combination of a file system and parameters. It is a recipe on how to create an os and everything it is told that it is needed to do. It is essentially a vm class that can be instantiated multiple times via [containers](#Docker-Container).
 
 # Building Docker Images
-You go into the image and then you make commits.
-Using dockerfile, this a version control way of using docker images.
+You can go into the image and then make commits.
+However [dockerfile](https://github.com/ZXYmania/zxymania.github.io/wiki/DockerFile) is a version controlled way of using docker images. It allows you to make builds based on files to make tracking everything you're doing easy.
 
 
 # Using Docker Images
@@ -24,6 +19,8 @@ Using dockerfile, this a version control way of using docker images.
             removes the specified dockerimage of the declared version
     docker image tag {imagename} {tag}
             adds a tag to the docker image
+# Docker Container
+A container is an instatation of an [image](#Docker-Image), it is therefore immutable and will be back to it's default state whenever it is recreated.
     docker container logs -f {containername}
             
     docker container stats {containername}
