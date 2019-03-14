@@ -2,10 +2,10 @@ Docker is a system for making and running containers. This allows you to have a 
 
 
 Tools in Docker
-* [Docker Images](https://github.com/ZXYmania/zxymania.github.io/wiki/Docker-Images)
-* Docker Container
+* [Docker Image](https://github.com/ZXYmania/zxymania.github.io/wiki/Docker-Images)
+* [Docker Container](https://github.com/ZXYmania/zxymania.github.io/wiki/Docker-Images#Docker-Container)
 * [Docker Volumes](https://github.com/ZXYmania/zxymania.github.io/wiki/Docker-Volumes)
-* [Docker Networks](https://github.com/ZXYmania/zxymania.github.io/wiki/Docker-Networking)
+* [Docker Network](https://github.com/ZXYmania/zxymania.github.io/wiki/Docker-Networking)
 These tools can all be created, destoryed and will be stored by docker
 
 
