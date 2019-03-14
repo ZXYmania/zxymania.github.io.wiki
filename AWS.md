@@ -1,6 +1,9 @@
 The home page for aws.
-<!-- TOC -->autoauto- [AWS Journies](#aws-journies)auto- [Stacks](#stacks)autoauto<!-- /TOC -->
-#AWS Journies 
+# Contents
+* [AWS Journies](#aws-journies)
+* [Stacks](#stacks)
+
+# [AWS Journies]
 Aws Certification
 Introduction
 Creating Accounts
