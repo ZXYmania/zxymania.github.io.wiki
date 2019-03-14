@@ -1,5 +1,5 @@
 The home page for aws.
-# Contents
+# Content
 * [AWS Journies](#aws-journies)
 * [Stacks](#stacks)
 
