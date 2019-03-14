@@ -14,5 +14,5 @@ Static storage refers to files that can't be interacted with while stored. (They
 Active Storage refers to files that while stored can be mutated: eg databases and such
 
 # Static Websites
-S3 buckets have the ability to statically host a website, this means that they can't host jsreact websites etc.
+S3 buckets have the ability to statically host a website, this means that they can't host jsreact websites or databases.
 The correct formatting for a static website hosting on amazon is http://{bucketname}.s3-website-{region}.com
