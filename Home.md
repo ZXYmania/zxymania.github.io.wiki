@@ -1,6 +1,6 @@
 # Applications
 * [AWS](https://github.com/ZXYmania/zxymania.github.io/wiki/AWS)
-* JS React
+* [JS React](https://github.com/ZXYmania/zxymania.github.io/wiki/JS-React)
 * [Docker](https://github.com/ZXYmania/zxymania.github.io/wiki/Docker)
 * [Juma](https://github.com/ZXYmania/zxymania.github.io/wiki/Juma)
 # Training Materials
